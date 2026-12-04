@@ -21,7 +21,7 @@ education:
 experience:
   - organization: Tencent Hunyuan
     role: Qingyun Program Intern
-    period: May 2026 &ndash; Present
+    period: May 2026 &ndash; Dec 2026
     logo: /images/Logo_tencent.png
     logo_alt: Tencent Hunyuan logo
     description: "Worked on reasoning for Hunyuan digital-human agents, focusing on agent harness design and agentic RL optimization for multi-step tool use."

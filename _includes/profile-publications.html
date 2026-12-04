@@ -1,23 +1,23 @@
 <style>
 .pub-list { margin: 0; }
 .pub-item {
-  display: flex; gap: 1.25rem; align-items: flex-start;
-  padding: 1.25rem 0; border-bottom: 1px solid #e6e8eb;
+  display: flex; gap: 1.1rem; align-items: flex-start;
+  padding: 1.2rem 0; border-bottom: 1px solid #e6e8eb;
 }
 .pub-item:first-child { padding-top: .35rem; }
 .pub-item:last-child { border-bottom: none; }
 .pub-thumb {
-  flex: 0 0 220px; width: 220px;
+  flex: 0 0 180px; width: 180px;
   border: 1px solid #e6e8eb; border-radius: 6px;
   background: #f7f8fa; overflow: hidden;
   transition: transform .2s ease, box-shadow .2s ease;
 }
-.pub-thumb img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.pub-thumb img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .pub-item:hover .pub-thumb { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,.14); }
 .pub-body { flex: 1 1 auto; min-width: 0; }
 .pub-venue {
   display: inline-block; margin-bottom: .5rem;
-  font-size: .7rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+  font-size: .72rem; font-weight: 700; letter-spacing: .02em;
   color: #185abc; background: #eef4fd; border: 1px solid #d3e3fb;
   border-radius: 4px; padding: .14rem .5rem;
 }
@@ -33,6 +33,9 @@
 }
 .pub-links a:hover { background: #185abc; color: #fff; }
 .pub-note { font-size: .8rem; color: #6b7280; margin: .9rem 0 0; }
+@media (min-width: 925px) {
+  .page, .archive { padding-left: 1% !important; padding-right: 1% !important; }
+}
 @media (max-width: 768px) {
   .pub-item { flex-direction: column; gap: .8rem; }
   .pub-thumb { flex: 0 0 auto; width: 100%; }
@@ -44,7 +47,7 @@
     <article class="pub-item">
       {% if publication.preview %}
         <div class="pub-thumb">
-          <img src="{{ publication.preview | relative_url }}" alt="Teaser figure for {{ publication.title }}" loading="lazy" width="800" height="500">
+          <img src="{{ publication.preview | relative_url }}" alt="First page of {{ publication.title }}" loading="lazy" width="800" height="600">
         </div>
       {% endif %}
       <div class="pub-body">
