@@ -1,11 +1,68 @@
-<ol class="publication-list">
-  {% for publication in site.data.profile.publications %}
-    <li>
-      {% for author in publication.authors %}{% if author == site.name %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %}{% if publication.equal_contributors and publication.equal_contributors contains author %}*{% endif %}{% if publication.corresponding_authors and publication.corresponding_authors contains author %}<sup>&dagger;</sup>{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}.
-      {{ publication.title }}.{% if publication.venue %} <strong>{{ publication.venue }}</strong>.{% endif %}
-      {% for link in publication.links %}[<a href="{{ link.url }}">{{ link.label }}</a>]{% unless forloop.last %} {% endunless %}{% endfor %}
-    </li>
-  {% endfor %}
-</ol>
+<style>
+.pub-list { margin: 0; }
+.pub-item {
+  display: flex; gap: 1.25rem; align-items: flex-start;
+  padding: 1.25rem 0; border-bottom: 1px solid #e6e8eb;
+}
+.pub-item:first-child { padding-top: .35rem; }
+.pub-item:last-child { border-bottom: none; }
+.pub-thumb {
+  flex: 0 0 220px; width: 220px;
+  border: 1px solid #e6e8eb; border-radius: 6px;
+  background: #f7f8fa; overflow: hidden;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.pub-thumb img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.pub-item:hover .pub-thumb { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,.14); }
+.pub-body { flex: 1 1 auto; min-width: 0; }
+.pub-venue {
+  display: inline-block; margin-bottom: .5rem;
+  font-size: .7rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+  color: #185abc; background: #eef4fd; border: 1px solid #d3e3fb;
+  border-radius: 4px; padding: .14rem .5rem;
+}
+.pub-title { font-size: 1.08rem; font-weight: 600; line-height: 1.4; margin: 0 0 .45rem; }
+.pub-authors { font-size: .87rem; line-height: 1.6; color: #4a4f57; margin: 0 0 .6rem; }
+.pub-authors strong { color: #1d2129; }
+.pub-links { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; }
+.pub-links a {
+  font-size: .76rem; font-weight: 600; text-decoration: none;
+  color: #185abc; background: #f4f9ff; border: 1px solid #c9ddf6;
+  border-radius: 4px; padding: .2rem .6rem;
+  transition: background .2s ease, color .2s ease;
+}
+.pub-links a:hover { background: #185abc; color: #fff; }
+.pub-note { font-size: .8rem; color: #6b7280; margin: .9rem 0 0; }
+@media (max-width: 768px) {
+  .pub-item { flex-direction: column; gap: .8rem; }
+  .pub-thumb { flex: 0 0 auto; width: 100%; }
+}
+</style>
 
-<p><small>* denotes equal contribution. <sup>&dagger;</sup> denotes corresponding author.</small></p>
+<div class="pub-list">
+  {% for publication in site.data.profile.publications %}
+    <article class="pub-item">
+      {% if publication.preview %}
+        <div class="pub-thumb">
+          <img src="{{ publication.preview | relative_url }}" alt="Teaser figure for {{ publication.title }}" loading="lazy" width="800" height="500">
+        </div>
+      {% endif %}
+      <div class="pub-body">
+        {% if publication.venue %}
+          <span class="pub-venue">{{ publication.venue }}</span>
+        {% else %}
+          <span class="pub-venue">Preprint</span>
+        {% endif %}
+        <div class="pub-title">{{ publication.title }}</div>
+        <p class="pub-authors">
+          {% for author in publication.authors %}{% if author == site.name %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %}{% if publication.equal_contributors and publication.equal_contributors contains author %}*{% endif %}{% if publication.corresponding_authors and publication.corresponding_authors contains author %}<sup>&dagger;</sup>{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
+        </p>
+        <div class="pub-links">
+          {% for link in publication.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}
+        </div>
+      </div>
+    </article>
+  {% endfor %}
+</div>
+
+<p class="pub-note"><small>* denotes equal contribution. <sup>&dagger;</sup> denotes corresponding author.</small></p>

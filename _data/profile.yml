@@ -24,24 +24,29 @@ experience:
     period: May 2026 &ndash; Present
     logo: /images/Logo_tencent.png
     logo_alt: Tencent Hunyuan logo
+    description: "Worked on reasoning for Hunyuan digital-human agents, focusing on agent harness design and agentic RL optimization for multi-step tool use."
   - organization: Shanghai AI Laboratory
     role: Research Intern
     period: Sept. 2025 &ndash; Apr. 2026
     logo: /images/Logo_shailab.png
     logo_alt: Shanghai AI Laboratory logo
+    description: "Studied RL-based safe and trustworthy model alignment, and built a comprehensive benchmark for evaluating personalized long-horizon reasoning agents."
   - organization: Noah's Ark Lab, Huawei
     role: Research Collaboration
     period: Dec. 2024 &ndash; Aug. 2025
     logo: /images/Logo_huawei.png
     logo_alt: Huawei logo
+    description: "Developed constraint-aware planning for the Huawei Xiaoyi agent, tackling travel itinerary design and calendar scheduling through task decomposition and tool use."
   - organization: Alibaba Cloud
     role: Research Intern
     period: May 2024 &ndash; Aug. 2024
     logo: /images/Logo_alibaba.jpg
     logo_alt: Alibaba Cloud logo
+    description: "Built personalized dialogue pipelines for conversational agents, with user-adaptive response generation and long-context memory across multi-turn interactions."
 
 publications:
   - title: "VAMR: Multi-Question Agentic Reasoning for Efficient Long-Form Video Understanding"
+    preview: /images/pubs/vamr.png
     authors:
       - Runquan Gui
       - Hanzhu Chen
@@ -58,6 +63,7 @@ publications:
         url: https://github.com/aintdoin/VAMR
   - title: "Pi-Bench: Evaluating Proactive Personal Assistant Agents in Long-Horizon Workflows"
     venue: NeurIPS 2026
+    preview: /images/pubs/pi-bench.png
     authors:
       - Haoran Zhang
       - Luxin Xu
@@ -91,6 +97,7 @@ publications:
         url: https://github.com/Simplified-Reasoning/Pi-Bench
   - title: Learning to Reason Faithfully through Step-Level Faithfulness Maximization
     venue: EMNLP 2026
+    preview: /images/pubs/faithrl.png
     authors:
       - Runquan Gui
       - Yafu Li
@@ -107,6 +114,7 @@ publications:
         url: https://github.com/aintdoin/FaithRL
   - title: "Short Chains, Deep Thoughts: Balancing Reasoning Efficiency and Intra-Segment Capability via Split-Merge Optimization"
     venue: ICML 2026
+    preview: /images/pubs/cosmo.png
     authors:
       - Runquan Gui
       - Jie Wang
@@ -123,6 +131,7 @@ publications:
         url: https://github.com/aintdoin/CoSMo
   - title: "ArborKV: Structure-Aware KV Cache Management for Scaling Tree-based LLM Reasoning"
     venue: ICML 2026
+    preview: /images/pubs/arborkv.png
     authors:
       - Yeqiu Chen
       - Ziyan Liu
@@ -139,6 +148,7 @@ publications:
         url: https://github.com/WanyeJJ/ArborKV
   - title: "HyperTree Planning: Enhancing LLM Reasoning via Hierarchical Thinking"
     venue: ICML 2025
+    preview: /images/pubs/htp.png
     authors:
       - Runquan Gui
       - Zhihai Wang

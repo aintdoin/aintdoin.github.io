@@ -1,8 +1,23 @@
-<ul style="list-style:none; padding-left:0;">
+<style>
+.exp-list { display: flex; flex-direction: column; gap: 15px; }
+.exp-item { display: flex; align-items: flex-start; gap: 14px; }
+.exp-logo { flex: 0 0 104px; width: 104px; height: 60px; object-fit: contain; }
+.exp-body { flex: 1 1 auto; min-width: 0; }
+.exp-head { font-size: .93rem; line-height: 1.5; }
+.exp-desc { font-size: .86rem; line-height: 1.6; color: #4a4f57; margin: .3rem 0 0; }
+@media (max-width: 768px) {
+  .exp-item { flex-direction: column; gap: 8px; }
+}
+</style>
+
+<div class="exp-list">
   {% for item in site.data.profile.experience %}
-    <li style="display:flex; align-items:center; gap:12px; margin-bottom:10px;">
-      <img src="{{ item.logo | relative_url }}" alt="{{ item.logo_alt }}" style="width:104px; height:60px; object-fit:contain;">
-      <span>{{ item.organization }}, <strong>{{ item.role }}</strong>, {{ item.period }}</span>
-    </li>
+    <div class="exp-item">
+      <img class="exp-logo" src="{{ item.logo | relative_url }}" alt="{{ item.logo_alt }}" loading="lazy">
+      <div class="exp-body">
+        <div class="exp-head">{{ item.organization }}, <strong>{{ item.role }}</strong>, {{ item.period }}</div>
+        {% if item.description %}<p class="exp-desc">{{ item.description }}</p>{% endif %}
+      </div>
+    </div>
   {% endfor %}
-</ul>
+</div>
