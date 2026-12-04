@@ -3,7 +3,7 @@ locale                   : "en-US"
 title                    : "Runquan Gui"
 title_separator          : "-"
 name                     : &name "Runquan Gui"
-description              : &description "Runquan Gui is a Ph.D. student at USTC researching LLM post-training, agents, reinforcement learning, and world models."
+description              : &description "Runquan Gui is a Ph.D. student at USTC researching agents, reinforcement learning, physical AI, and recursive self-improvement."
 url                      : https://aintdoin.github.io
 baseurl                  : ""
 repository               : "aintdoin/aintdoin.github.io"
