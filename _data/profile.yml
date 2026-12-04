@@ -54,6 +54,8 @@ publications:
     links:
       - label: Paper
         url: https://arxiv.org/abs/2610.11171
+      - label: Code
+        url: https://github.com/aintdoin/VAMR
   - title: "Pi-Bench: Evaluating Proactive Personal Assistant Agents in Long-Horizon Workflows"
     venue: NeurIPS 2026
     authors:
@@ -133,6 +135,8 @@ publications:
     links:
       - label: Paper
         url: https://arxiv.org/pdf/2605.22106
+      - label: Code
+        url: https://github.com/WanyeJJ/ArborKV
   - title: "HyperTree Planning: Enhancing LLM Reasoning via Hierarchical Thinking"
     venue: ICML 2025
     authors:
@@ -152,7 +156,7 @@ publications:
       - label: Paper
         url: https://arxiv.org/pdf/2505.02322
       - label: Code
-        url: https://github.com/aintdoin/hypertree-planning
+        url: https://github.com/aintdoin/hypertreeplanning
 
 honors:
   - '"Qiangwei" Scholarship, 2021 & 2023'
