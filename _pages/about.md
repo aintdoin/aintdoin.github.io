@@ -18,7 +18,7 @@ Selected Publications
 
 {% include profile-publications.html %}
 
-Intern & Collaboration
+Experience
 ======
 
 {% include profile-experience.html %}
